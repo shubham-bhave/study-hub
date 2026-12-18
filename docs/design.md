@@ -13,7 +13,7 @@
            5. My Library : Saved + Uploaded
 ## Later (v2) :
 	   1. Karma and Ratings
-	   2. Search by typing 
+	   2. Type Out PYQs
 	   3. Email Verification
            4. Report
            5. Profile Page with Karma tag
@@ -26,6 +26,6 @@
            4. My Library : Two Tabs : Saved and My Uploads 
 	   5: Result : Title, Subject, Uploader Name and a Download and Save Button
 ## Data :
-	1. Users : id ,name ,email , passsword_hash, stream, year, created_at
-	2. Docs : id, uploaderID, title, type(note or PYQs), subject, stream, year, file_path, uploaded_at , download_count
+	1. users : id ,name ,email , password_hash, stream, year, created_at
+	2. documents : id, uploaderID, title, type(note or PYQs), subject, stream, year, file_path, uploaded_at , download_count
 	3. saves : user_id, document_id,saved_at
